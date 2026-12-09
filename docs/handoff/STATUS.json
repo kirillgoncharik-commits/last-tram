@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-09",
+  "phase": "SPEC_READY",
+  "runtime": "NOT_IMPLEMENTED",
+  "milestones": {
+    "M0": "PLANNED",
+    "M1": "PLANNED",
+    "M2": "PLANNED",
+    "M3": "PLANNED",
+    "M4": "PLANNED",
+    "M5": "PLANNED",
+    "M6": "PLANNED",
+    "M7": "PLANNED"
+  },
+  "next_action": "M0: inspect current repository and donor refs; select baseline; import independent shell",
+  "tests_run": "Document integrity only; no game runtime tests",
+  "deployed": false
+}

@@ -1,0 +1,9 @@
+target,destination,app_id,sdk,access,integration,build_status,submission_status,source_sha,build_id,archive_sha256,artifact,url,deployment_submission_id,host_verification,rollback,distribution,blocker,next_action
+web,new /games/last-tram/ on nuts.bid,NOT_CREATED,none,NOT_CHECKED,PLANNED,NOT_BUILT,NOT_CREATED,,,,,,,NOT_CHECKED,,N/A,,Создать независимый target и проверить доступ/требования по приложению 05
+itch,new Last Tram listing,NOT_CREATED,none,NOT_CHECKED,PLANNED,NOT_BUILT,NOT_CREATED,,,,,,,NOT_CHECKED,,N/A,,Создать независимый target и проверить доступ/требования по приложению 05
+crazygames-basic,new game id,NOT_CREATED,none by selected design,NOT_CHECKED,PLANNED,NOT_BUILT,NOT_CREATED,,,,,,,NOT_CHECKED,,N/A,,Создать независимый target и проверить доступ/требования по приложению 05
+crazygames-full,new Last Tram Full profile,NOT_CREATED,CrazyGames SDK when available,NOT_CHECKED,PLANNED,NOT_BUILT,NOT_CREATED,,,,,,,NOT_CHECKED,,N/A,,Создать независимый target и проверить доступ/требования по приложению 05
+playgama,new sandbox/app id,NOT_CREATED,Playgama Bridge,NOT_CHECKED,PLANNED,NOT_BUILT,NOT_CREATED,,,,,,,NOT_CHECKED,,OFF,,Создать независимый target и проверить доступ/требования по приложению 05
+yandex,new draft/app id,NOT_CREATED,Yandex SDK,NOT_CHECKED,PLANNED,NOT_BUILT,NOT_CREATED,,,,,,,NOT_CHECKED,,N/A,,Создать независимый target и проверить доступ/требования по приложению 05
+gamepix,new listing/app id,NOT_CREATED,GamePix SDK,NOT_CHECKED,PLANNED,NOT_BUILT,NOT_CREATED,,,,,,,NOT_CHECKED,,OFF,,Создать независимый target и проверить доступ/требования по приложению 05
+y8,new listing/app id,NOT_CREATED,Y8 SDK,NOT_CHECKED,PLANNED,NOT_BUILT,NOT_CREATED,,,,,,,NOT_CHECKED,,N/A,,Создать независимый target и проверить доступ/требования по приложению 05

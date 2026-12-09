@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-09",
+  "repository": "kirillgoncharik-commits/last-tram",
+  "repository_initial_observation": "branches=[]; documentation package created afterward",
+  "runtime_status": "NOT_IMPORTED",
+  "donor_repository": "kirillgoncharik-commits/web-games-nuts",
+  "confirmed_contract_sha": "a3ef976931c9564cb8768fbf021373b5eed9b2a8",
+  "recharge_candidate_sha": "869d5288fa4a84aa01bff6d4017463af65e883ac",
+  "candidate_comparison": {
+    "ahead": 1,
+    "behind": 0,
+    "changed_paths": [
+      "games/cinder-shift/src/mission.ts",
+      "games/cinder-shift/src/session/mission-pressure.ts",
+      "tests/energy-attempts.spec.ts"
+    ],
+    "accepted_for_import": false
+  },
+  "selected_import_sha": null,
+  "site_repository": "kirillgoncharik-commits/nutsbid",
+  "site_manifest_observation": {
+    "path": "public/games/cinder-shift/build-manifest.json",
+    "source_sha": "a3ef976931c9564cb8768fbf021373b5eed9b2a8",
+    "release": "0.8.0-alpha.18",
+    "live_host_checked": false
+  },
+  "sources": [
+    {
+      "file": "docs/references/package-alpha18.json",
+      "url": "https://github.com/kirillgoncharik-commits/web-games-nuts/blob/a3ef976931c9564cb8768fbf021373b5eed9b2a8/package.json",
+      "blob_sha": "d4ad5abc2806246c1a53f70078810e702af4389b",
+      "sha256": "079411507c0b4f4c5a33337a0085cd31869ba750af56720aec0339cc0c962b15"
+    },
+    {
+      "file": "docs/references/targets-alpha18.json",
+      "url": "https://github.com/kirillgoncharik-commits/web-games-nuts/blob/a3ef976931c9564cb8768fbf021373b5eed9b2a8/games/cinder-shift/platforms/targets.json",
+      "blob_sha": "daa4048f17dc06b0e391ee8b53c50675e739c19c",
+      "sha256": "f7b5870c998083b0872dceb492d3b505f6f379ea7fcb6c8d8246d138765c82c7"
+    },
+    {
+      "file": "docs/references/energy-attempts.ru.md",
+      "url": "https://github.com/kirillgoncharik-commits/web-games-nuts/blob/a3ef976931c9564cb8768fbf021373b5eed9b2a8/docs/cinder-shift/energy-attempts.ru.md",
+      "blob_sha": "e87d06d20f6953273d30a7b93a686e1ee72f54a6",
+      "sha256": "b8df9e3a84d3ba70a3732d327782ac9be43c7a54c355b48c4a00b2150e29c5ba"
+    },
+    {
+      "file": "docs/references/campaign-arcade-score.ru.md",
+      "url": "https://github.com/kirillgoncharik-commits/web-games-nuts/blob/a3ef976931c9564cb8768fbf021373b5eed9b2a8/docs/cinder-shift/campaign-arcade-score.ru.md",
+      "blob_sha": "98c4e08549322722f56003e3e0922218d0f01623",
+      "sha256": "89cc3364a095033348cb25bbb74a09530d1acabe91203b19e9df4efbca96952f"
+    },
+    {
+      "file": "docs/references/rework-room-registry.json",
+      "url": "https://github.com/kirillgoncharik-commits/web-games-nuts/blob/a3ef976931c9564cb8768fbf021373b5eed9b2a8/docs/cinder-shift/rework-room-registry.json",
+      "blob_sha": "9212e4f14c475a670c2eaca11ae6f5fc3738611f",
+      "sha256": "28995701c93a7a89182d6e7306fab5ad9bb1646886dcb0981084f177943f7037"
+    },
+    {
+      "file": "docs/references/new-world-runtime-registry.json",
+      "url": "https://github.com/kirillgoncharik-commits/web-games-nuts/blob/a3ef976931c9564cb8768fbf021373b5eed9b2a8/docs/cinder-shift/new-world-runtime-registry.json",
+      "blob_sha": "13df26f8268b08a22cbd495bc509ba9d82c9fdbc",
+      "sha256": "2bd729ea5ad79c395bf29b19fcf024ee59c6f32d1aed54d6e11a2f8fff103af0"
+    }
+  ],
+  "room_counts": [
+    44,
+    20,
+    20
+  ],
+  "mission_counts": [
+    5,
+    5,
+    5
+  ],
+  "ports": [
+    "web",
+    "itch",
+    "crazygames-basic",
+    "crazygames-full",
+    "playgama",
+    "yandex",
+    "gamepix",
+    "y8"
+  ]
+}

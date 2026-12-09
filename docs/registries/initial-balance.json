@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "status": "PROPOSED_NOT_PLAYTESTED",
+  "game_id": "last-tram-64",
+  "scope": "M1; per-mission capacities recalculated after measurement",
+  "energy": {
+    "capacity_eu": 240,
+    "drain_eu_per_combat_second": 1,
+    "attack_eu": 0.5,
+    "w4_eu": 1.5,
+    "hit_fraction": 0.2,
+    "heavy_fraction": 0.4,
+    "manual_block_fraction": 0.03,
+    "station_fraction": 0.3333333333333333,
+    "small_cache_fraction": 0.16666666666666666
+  },
+  "combo": [
+    {
+      "startup_ms": 80,
+      "active_ms": 70,
+      "recovery_ms": 150,
+      "damage": 1
+    },
+    {
+      "startup_ms": 100,
+      "active_ms": 70,
+      "recovery_ms": 170,
+      "damage": 1
+    },
+    {
+      "startup_ms": 150,
+      "active_ms": 90,
+      "recovery_ms": 240,
+      "damage": 2
+    }
+  ],
+  "input_buffer_ms": 100,
+  "combo_continue_ms": 300,
+  "dodge": {
+    "duration_ms": 180,
+    "invulnerable_from_ms": 70,
+    "invulnerable_until_ms": 140,
+    "cooldown_ms": 900
+  },
+  "hurt_invulnerability_ms": 700,
+  "hit_stop_ms": {
+    "normal": 40,
+    "finisher": 60
+  },
+  "enemy_attack_limit": 2,
+  "opposite_side_contact_spacing_ms": 250,
+  "pipe_swings": 8,
+  "attempts": {
+    "standard": 3,
+    "hard": 2,
+    "nightmare": 1
+  }
+}
